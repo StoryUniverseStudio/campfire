@@ -10,7 +10,7 @@ A campfire for Blender, in a ring of old stones: stacked and unlit, burning down
 - **Three detail levels:** for 4K close-ups, normal shots and backgrounds
 - **CC0:** free for anything, with no credit needed
 
-**There are no flames or smoke.** The burning one has glowing embers that give off real light.
+The burning one has glowing embers that give off real light. **Flames and smoke are separate,** in [Flame](https://github.com/StoryUniverseStudio/flame) and [Smoke](https://github.com/StoryUniverseStudio/smoke). See [Adding flames and smoke](#adding-flames-and-smoke).
 
 ## Quick start
 
@@ -50,6 +50,16 @@ Move or turn a fire with the empty in the middle, which is at ground level. Each
 - **Change the glow:** see [Charred wood](https://github.com/StoryUniverseStudio/wood-charred).
 
 ![Close-up of the embers](images/embers.jpg)
+
+## Adding flames and smoke
+
+Append these and put them in the middle of the fire. Neither is needed, and nothing is linked.
+
+| Fire | [Flame](https://github.com/StoryUniverseStudio/flame) | [Smoke](https://github.com/StoryUniverseStudio/smoke) |
+|---|---|---|
+| **Burning campfire**, with flames | **Campfire flames**, 4.5 cm above the ground | **Campfire smoke**, 34 cm above the ground |
+| **Burning campfire**, embers only | None | **Campfire smoke**, 10 cm above the ground |
+| **Burnt-out campfire** | None | **Thin smoke**, 5 cm above the ground |
 
 ## What it's made from
 
@@ -100,5 +110,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.2:** the readme explains how to add flames and smoke. The Blender files are the same
 - **1.0.1:** adds tags and a thumbnail to asset.json. The Blender files are the same
 - **1.0.0:** first version

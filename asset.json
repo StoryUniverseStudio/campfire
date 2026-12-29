@@ -4,7 +4,7 @@
   "name": "campfire",
   "title": "Campfire",
   "description": "A campfire for Blender, in a ring of old stones: stacked and unlit, burning down to embers, or burnt out.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/campfire",

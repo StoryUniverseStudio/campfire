@@ -34,7 +34,7 @@ bpy.data.objects["Burning campfire"].location = (0, 0, 0)
 - **Stones are sunk** about a quarter of their height, so the ground has to hide the bottom of them. One lies outside the ring on purpose.
 - **Nothing is automatic between pieces.** There are no drivers, constraints or physics.
 - **Materials** are set on the objects, not the meshes, in the light files.
-- **Light:** the embers light the scene in Cycles. For a fire with flames, add your own light too.
+- **Light:** the embers light the scene in Cycles. For flames, append `Campfire flames` from [Flame](https://github.com/StoryUniverseStudio/flame) at Z = 0.045. It lights the scene in Cycles, but EEVEE needs a lamp. For smoke, append `Campfire smoke` from [Smoke](https://github.com/StoryUniverseStudio/smoke), at Z = 0.34 above flames or 0.10 above embers. They aren't dependencies.
 
 ## Known traps
 
