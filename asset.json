@@ -1,48 +1,62 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
   "schema": 1,
   "name": "campfire",
   "title": "Campfire",
   "description": "A campfire for Blender, in a ring of old stones: stacked and unlit, burning down to embers, or burnt out.",
-  "version": "1.0.2",
+  "version": "2.0.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/campfire",
-  "tags": [
-    "campfire",
-    "camping",
-    "ember",
-    "fire",
-    "firewood",
-    "outdoor",
-    "stone"
-  ],
+  "tags": ["campfire", "camping", "ember", "fire", "firewood", "outdoor", "stone"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  },
+  "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
-      "StoryUniverseStudio/log": "1.0.0",
-      "StoryUniverseStudio/stone": "1.0.0",
-      "StoryUniverseStudio/ash-bed": "1.0.0",
-      "StoryUniverseStudio/bark-oak": "1.0.0",
-      "StoryUniverseStudio/bark-sycamore": "1.0.0",
-      "StoryUniverseStudio/stone-weathered": "1.0.0",
-      "StoryUniverseStudio/wood-charred": "1.0.0",
-      "StoryUniverseStudio/wood-oak": "1.0.4",
-      "StoryUniverseStudio/ash": "1.0.0"
+      "StoryUniverseStudio/ash": "1.0.1",
+      "StoryUniverseStudio/ash-bed": "1.0.1",
+      "StoryUniverseStudio/bark-oak": "1.0.1",
+      "StoryUniverseStudio/bark-sycamore": "1.0.1",
+      "StoryUniverseStudio/log": "1.0.1",
+      "StoryUniverseStudio/stone": "1.0.1",
+      "StoryUniverseStudio/stone-weathered": "1.0.1",
+      "StoryUniverseStudio/wood-charred": "1.0.1",
+      "StoryUniverseStudio/wood-oak": "1.0.5"
     },
     "build": {
-      "StoryUniverseStudio/log": "1.0.0",
-      "StoryUniverseStudio/stone": "1.0.0",
-      "StoryUniverseStudio/ash-bed": "1.0.0",
-      "StoryUniverseStudio/bark-oak": "1.0.0",
-      "StoryUniverseStudio/bark-sycamore": "1.0.0",
-      "StoryUniverseStudio/stone-weathered": "1.0.0",
-      "StoryUniverseStudio/wood-charred": "1.0.0",
-      "StoryUniverseStudio/wood-oak": "1.0.4",
-      "StoryUniverseStudio/ash": "1.0.0"
+      "StoryUniverseStudio/ash": "1.0.1",
+      "StoryUniverseStudio/ash-bed": "1.0.1",
+      "StoryUniverseStudio/asset-format": "1.6.1",
+      "StoryUniverseStudio/bark-oak": "1.0.1",
+      "StoryUniverseStudio/bark-sycamore": "1.0.1",
+      "StoryUniverseStudio/log": "1.0.1",
+      "StoryUniverseStudio/stone": "1.0.1",
+      "StoryUniverseStudio/stone-weathered": "1.0.1",
+      "StoryUniverseStudio/wood-charred": "1.0.1",
+      "StoryUniverseStudio/wood-oak": "1.0.5"
     }
+  },
+  "recipes": ["Unlit campfire.json", "Burning campfire.json", "Burnt-out campfire.json"],
+  "interface": {
+    "offers": [
+      {
+        "name": "Unlit campfire",
+        "kind": "collection",
+        "file": "Unlit campfire.blend",
+        "settings": [{"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}]
+      },
+      {
+        "name": "Burning campfire",
+        "kind": "collection",
+        "file": "Burning campfire.blend",
+        "settings": [{"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}]
+      },
+      {
+        "name": "Burnt-out campfire",
+        "kind": "collection",
+        "file": "Burnt-out campfire.blend",
+        "settings": [{"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}]
+      }
+    ]
   }
 }

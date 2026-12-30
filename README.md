@@ -7,7 +7,7 @@ A campfire for Blender, in a ring of old stones: stacked and unlit, burning down
 - **Every piece is separate:** each log, stone and twig can be selected, moved or swapped
 - **The same ring each time:** only the wood and ash change, so you can cut from one state to the next
 - **Light files:** the shapes and materials stay in their own repositories
-- **Three detail levels:** for 4K close-ups, normal shots and backgrounds
+- **Three detail levels:** for 4K close-ups, normal shots and backgrounds, set on each piece
 - **CC0:** free for anything, with no credit needed
 
 The burning one has glowing embers that give off real light. **Flames and smoke are separate,** in [Flame](https://github.com/StoryUniverseStudio/flame) and [Smoke](https://github.com/StoryUniverseStudio/smoke). See [Adding flames and smoke](#adding-flames-and-smoke).
@@ -22,22 +22,15 @@ git clone https://github.com/StoryUniverseStudio/campfire
 python3 asset-format/asset_tool.py fetch campfire
 ```
 
-Then open one of these, or append one of its collections:
+Then link or append one of these collections:
 
-| File | For | Faces in each fire |
+| Collection | File | What it shows |
 |---|---|---|
-| `Campfire.blend` | Changing the pieces | Depends on Detail |
-| `Campfire - Hero.blend` | Close-ups | 3,794,231 to 5,195,949 |
-| `Campfire - Standard.blend` | Normal shots | 37,858 to 52,446 |
-| `Campfire - Background.blend` | Filling a scene | 2,404 to 3,236 |
+| **Unlit campfire** | `Unlit campfire.blend` | Fresh wood stacked in an old ring |
+| **Burning campfire** | `Burning campfire.blend` | Charred logs with glowing embers |
+| **Burnt-out campfire** | `Burnt-out campfire.blend` | Cold charcoal and ash, the morning after |
 
-| Collection | What it shows |
-|---|---|
-| **Unlit campfire** | Fresh wood stacked in an old ring |
-| **Burning campfire** | Charred logs with glowing embers |
-| **Burnt-out campfire** | Cold charcoal and ash, the morning after |
-
-Move or turn a fire with the empty in the middle, which is at ground level. Each is about 1.3 metres across. Made and tested in Blender 5.3. Older versions haven't been tested.
+The files have no scripts inside. Move or turn a fire with the empty in the middle, which is at ground level. Each is about 1.3 metres across. Made and tested in Blender 5.3. Older versions haven't been tested.
 
 ![Fresh wood stacked in an old ring](images/unlit.jpg)
 
@@ -46,7 +39,7 @@ Move or turn a fire with the empty in the middle, which is at ground level. Each
 ## Changing it
 
 - **Move or delete** any piece. Nothing else depends on it.
-- **Change a shape:** open `Campfire.blend`, select a piece, and change the settings in its modifier. [Log](https://github.com/StoryUniverseStudio/log), [Stone](https://github.com/StoryUniverseStudio/stone) and [Ash bed](https://github.com/StoryUniverseStudio/ash-bed) explain them all.
+- **Change a shape:** open one of the files, select a piece, and change the settings in its modifier. [Log](https://github.com/StoryUniverseStudio/log), [Stone](https://github.com/StoryUniverseStudio/stone) and [Ash bed](https://github.com/StoryUniverseStudio/ash-bed) explain them all.
 - **Change the glow:** see [Charred wood](https://github.com/StoryUniverseStudio/wood-charred).
 
 ![Close-up of the embers](images/embers.jpg)
@@ -72,11 +65,26 @@ Append these and put them in the middle of the fire. Neither is needed, and noth
 
 ## Rebuilding it
 
-`python3 asset-format/asset_tool.py fetch campfire --build` gets everything needed. Then, from this folder, run:
+You only need this if you change the design. Each one is described in its own file, such as `Unlit campfire.json`, which lists the parts, their settings and where each piece goes. There are no scripts here. The shared compiler in [asset-format](https://github.com/StoryUniverseStudio/asset-format) builds the Blender files from them:
 
 ```
-blender -b --factory-startup --python-exit-code 1 -P source/build.py
+python3 asset-format/asset_tool.py fetch campfire --build
+blender -b --factory-startup --python-exit-code 1 -P asset-format/compile.py -- "campfire/Unlit campfire.json" --make adjustable
+blender -b --factory-startup --python-exit-code 1 -P asset-format/compile.py -- "campfire/Burning campfire.json" --make adjustable
+blender -b --factory-startup --python-exit-code 1 -P asset-format/compile.py -- "campfire/Burnt-out campfire.json" --make adjustable
 ```
+
+## Ready-made versions
+
+These are plain meshes that can't be adjusted, for finished scenes. They aren't stored here. Build one with `--make`, such as `--make "Unlit campfire:Standard"`, or leave out `--make` to build everything.
+
+| Level | For | Faces |
+|---|---|---|
+| Hero | Close-ups | 3,794,231 to 5,195,949 |
+| Standard | Normal shots | 37,858 to 52,446 |
+| Background | Filling a scene | 2,404 to 3,236 |
+
+How recipes work is explained in [RECIPES.md](https://github.com/StoryUniverseStudio/asset-format/blob/v1.6.1/RECIPES.md).
 
 Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and exact versions of what this needs are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
@@ -100,7 +108,7 @@ See [ambientCG's licence page](https://docs.ambientcg.com/license/) for their te
 
 This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https://www.anthropic.com/) (model ID `claude-opus-5-6`) in [Claude Code](https://claude.com/claude-code).
 
-- **What the AI did:** wrote the Blender Python scripts that generate the models and materials, chose the textures, rendered the previews and wrote this readme.
+- **What the AI did:** wrote the recipes, the parts and the program that builds them, chose the textures, rendered the previews and wrote this readme.
 - **What a person did:** directed the work, set the quality target and reviewed the results.
 - **What isn't from this process:** the texture images, which are ambientCG's work, as credited above.
 
@@ -110,6 +118,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.0.0:** now built from recipes, one for each, instead of its own scripts. Each one is now in its own file. Ready-made files are no longer stored here, because the recipes can build them. The old files and scripts are in version 1.0.2. It looks the same
 - **1.0.2:** the readme explains how to add flames and smoke. The Blender files are the same
 - **1.0.1:** adds tags and a thumbnail to asset.json. The Blender files are the same
 - **1.0.0:** first version

@@ -1,0 +1,367 @@
+{
+  "recipe": 1,
+  "name": "Burning campfire",
+  "size": 0.6,
+  "uses": {
+    "ash": "github:StoryUniverseStudio/ash",
+    "ash-bed": "github:StoryUniverseStudio/ash-bed",
+    "bark-oak": "github:StoryUniverseStudio/bark-oak",
+    "bark-sycamore": "github:StoryUniverseStudio/bark-sycamore",
+    "log": "github:StoryUniverseStudio/log",
+    "stone": "github:StoryUniverseStudio/stone",
+    "stone-weathered": "github:StoryUniverseStudio/stone-weathered",
+    "wood-charred": "github:StoryUniverseStudio/wood-charred",
+    "wood-oak": "github:StoryUniverseStudio/wood-oak"
+  },
+  "parts": {"Stone": "stone/Stone", "Log": "log/Log", "Ash bed": "ash-bed/Ash bed"},
+  "materials": {
+    "Weathered stone": "stone-weathered/Weathered stone",
+    "Oak bark": "bark-oak/Oak bark",
+    "Oak": "wood-oak/Oak wood",
+    "Oak end grain": "wood-oak/Oak wood",
+    "Glowing embers": "wood-charred/Charred wood",
+    "Sycamore bark": "bark-sycamore/Sycamore bark",
+    "Ash": "ash/Ash"
+  },
+  "pieces": [
+    {
+      "name": "stone 1",
+      "at": [0.4399, -0.0139, 0.0274],
+      "turn": [0, -0.13, 3.058],
+      "scale": [0.891, 0.891, 0.891],
+      "part": "Stone",
+      "settings": {"Length": 0.2, "Width": 0.24, "Height": 0.14, "Seed": 7, "Cracks": 0.4, "Soot": 0.8},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 2",
+      "at": [0.3924, 0.2781, 0.0374],
+      "turn": [0, -3.058, 0.767],
+      "scale": [1.013, 1.013, 1.013],
+      "part": "Stone",
+      "settings": {"Length": 0.23, "Width": 0.19, "Height": 0.16, "Seed": 8, "Roundness": 0.35, "Cracks": 0.6, "Soot": 0.7},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 3",
+      "at": [0.1368, 0.4275, 0.0229],
+      "turn": [0, -0.086, -2.044],
+      "scale": [0.881, 0.881, 0.881],
+      "part": "Stone",
+      "settings": {"Length": 0.18, "Width": 0.26, "Height": 0.12, "Seed": 9, "Roundness": 0.6, "Cracks": 0.3, "Soot": 1},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 4",
+      "at": [-0.1703, 0.445, 0.0364],
+      "turn": [3.142, -0.092, -1.052],
+      "scale": [1.02, 1.02, 1.02],
+      "part": "Stone",
+      "settings": {"Length": 0.2, "Width": 0.24, "Height": 0.14, "Seed": 7, "Cracks": 0.4, "Soot": 0.8},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 5",
+      "at": [-0.3709, 0.2826, 0.0449],
+      "turn": [0, 0.114, -0.535],
+      "scale": [1.031, 1.031, 1.031],
+      "part": "Stone",
+      "settings": {"Length": 0.23, "Width": 0.19, "Height": 0.16, "Seed": 8, "Roundness": 0.35, "Cracks": 0.6, "Soot": 0.7},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 6",
+      "at": [-0.4647, 0.0231, 0.0269],
+      "turn": [3.142, -0.097, 0.036],
+      "scale": [0.961, 0.961, 0.961],
+      "part": "Stone",
+      "settings": {"Length": 0.18, "Width": 0.26, "Height": 0.12, "Seed": 9, "Roundness": 0.6, "Cracks": 0.3, "Soot": 1},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 7",
+      "at": [-0.3564, -0.2572, 0.0339],
+      "turn": [0, 0.014, 0.842],
+      "scale": [1.033, 1.033, 1.033],
+      "part": "Stone",
+      "settings": {"Length": 0.2, "Width": 0.24, "Height": 0.14, "Seed": 7, "Cracks": 0.4, "Soot": 0.8},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 8",
+      "at": [-0.199, -0.566, 0.0275],
+      "turn": [0, 0.104, 2.369],
+      "scale": [0.95, 0.95, 0.95],
+      "part": "Stone",
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 9",
+      "at": [0.1413, -0.4333, 0.0265],
+      "turn": [0, -3.04, -1.206],
+      "scale": [0.946, 0.946, 0.946],
+      "part": "Stone",
+      "settings": {"Length": 0.18, "Width": 0.26, "Height": 0.12, "Seed": 9, "Roundness": 0.6, "Cracks": 0.3, "Soot": 1},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "stone 10",
+      "at": [0.3781, -0.2885, 0.0289],
+      "turn": [0, 0.038, 2.261],
+      "scale": [0.869, 0.869, 0.869],
+      "part": "Stone",
+      "settings": {"Length": 0.2, "Width": 0.24, "Height": 0.14, "Seed": 7, "Cracks": 0.4, "Soot": 0.8},
+      "materials": {"Stone": "Weathered stone"}
+    },
+    {
+      "name": "burnt log 1",
+      "at": [0.213, 0.0247, 0.0705],
+      "turn": [-1.043, 0.123, -2.781],
+      "scale": [0.92, 0.92, 0.92],
+      "part": "Log",
+      "settings": {"Length": 0.4, "Seed": 7, "Burnt": 0.55},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt log 2",
+      "at": [0.0591, 0.1894, 0.0666],
+      "turn": [-0.972, 0.124, -2.312],
+      "scale": [0.84, 0.84, 0.84],
+      "part": "Log",
+      "settings": {"Length": 0.4, "Seed": 7, "Burnt": 0.55},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt log 3",
+      "at": [-0.2065, 0.0585, 0.0766],
+      "turn": [0.914, 0.091, -0.223],
+      "scale": [0.95, 0.95, 0.95],
+      "part": "Log",
+      "settings": {"Length": 0.4, "Seed": 7, "Burnt": 0.55},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt log 4",
+      "at": [-0.1161, -0.1817, 0.0594],
+      "turn": [-2.98, 0.091, 0.926],
+      "scale": [0.78, 0.78, 0.78],
+      "part": "Log",
+      "settings": {"Length": 0.4, "Seed": 7, "Burnt": 0.55},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt log 5",
+      "at": [0.0833, -0.2, 0.0657],
+      "turn": [-2.111, 0.09, 1.919],
+      "scale": [0.88, 0.88, 0.88],
+      "part": "Log",
+      "settings": {"Length": 0.4, "Seed": 7, "Burnt": 0.55},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt log 6",
+      "at": [0.0989, 0.1222, 0.0667],
+      "turn": [1.381, 0.083, -2.482],
+      "scale": [0.8, 0.8, 0.8],
+      "part": "Log",
+      "settings": {"Length": 0.4, "Seed": 7, "Burnt": 0.55},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt log 7",
+      "at": [-0.1532, -0.0412, 0.0907],
+      "turn": [-2.226, -0.306, 0.554],
+      "scale": [0.72, 0.72, 0.72],
+      "part": "Log",
+      "settings": {"Length": 0.4, "Seed": 7, "Burnt": 0.55},
+      "materials": {"Bark": "Sycamore bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt log 8",
+      "at": [-0.0175, -0.1571, 0.0798],
+      "turn": [-2.648, -0.177, 1.4],
+      "scale": [0.76, 0.76, 0.76],
+      "part": "Log",
+      "settings": {"Length": 0.4, "Seed": 7, "Burnt": 0.55},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt branch 1",
+      "at": [0.1347, 0.0576, 0.0405],
+      "turn": [0.526, 0.025, -2.619],
+      "scale": [0.913, 0.913, 0.913],
+      "part": "Log",
+      "settings": {"Length": 0.35, "Thickness": 0.045, "Taper": 0.2, "Seed": 8, "Crookedness": 0.7, "Thick end": "Broken", "Burnt": 0.7, "Burnt away": 0.6},
+      "materials": {"Bark": "Sycamore bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt branch 2",
+      "at": [-0.0833, 0.1587, 0.0565],
+      "turn": [-0.419, -0.238, -1.198],
+      "scale": [0.968, 0.968, 0.968],
+      "part": "Log",
+      "settings": {"Length": 0.35, "Thickness": 0.045, "Taper": 0.2, "Seed": 8, "Crookedness": 0.7, "Thick end": "Broken", "Burnt": 0.7, "Burnt away": 0.6},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt branch 3",
+      "at": [-0.1142, -0.0892, 0.0588],
+      "turn": [-1.697, -0.075, 0.681],
+      "scale": [1.08, 1.08, 1.08],
+      "part": "Log",
+      "settings": {"Length": 0.35, "Thickness": 0.045, "Taper": 0.2, "Seed": 8, "Crookedness": 0.7, "Thick end": "Broken", "Burnt": 0.7, "Burnt away": 0.6},
+      "materials": {"Bark": "Sycamore bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt branch 4",
+      "at": [0.0306, -0.2142, 0.1229],
+      "turn": [-1.554, -0.157, 1.798],
+      "scale": [1.089, 1.089, 1.089],
+      "part": "Log",
+      "settings": {"Length": 0.35, "Thickness": 0.045, "Taper": 0.2, "Seed": 8, "Crookedness": 0.7, "Thick end": "Broken", "Burnt": 0.7, "Burnt away": 0.6},
+      "materials": {"Bark": "Sycamore bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "burnt branch 5",
+      "at": [0.1907, -0.1733, 0.0825],
+      "turn": [-1.832, -2.717, -0.12],
+      "scale": [1.016, 1.016, 1.016],
+      "part": "Log",
+      "settings": {"Length": 0.35, "Thickness": 0.045, "Taper": 0.2, "Seed": 8, "Crookedness": 0.7, "Thick end": "Broken", "Burnt": 0.7, "Burnt away": 0.6},
+      "materials": {"Bark": "Sycamore bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 1",
+      "at": [-0.2173, -0.3361, 0.0121],
+      "turn": [2.117, 0.077, 1.265],
+      "scale": [0.554, 0.554, 0.554],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 2",
+      "at": [0.1519, -0.0771, 0.0405],
+      "turn": [0.387, 3.043, 0.112],
+      "scale": [0.837, 0.837, 0.837],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 3",
+      "at": [-0.1088, -0.0063, 0.0346],
+      "turn": [-1.399, 0.085, -0.124],
+      "scale": [0.529, 0.529, 0.529],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 4",
+      "at": [0.3388, 0.0022, 0.0112],
+      "turn": [1.697, 0.093, 1.301],
+      "scale": [0.505, 0.505, 0.505],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 5",
+      "at": [-0.1342, 0.1859, 0.0408],
+      "turn": [1.699, 0.093, -0.854],
+      "scale": [0.857, 0.857, 0.857],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 6",
+      "at": [-0.0144, 0.0621, 0.0831],
+      "turn": [2.094, -0.081, -1.882],
+      "scale": [0.581, 0.581, 0.581],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 7",
+      "at": [0.1823, -0.1802, 0.0123],
+      "turn": [0.774, 3.035, -0.033],
+      "scale": [0.568, 0.568, 0.568],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 8",
+      "at": [-0.0712, 0.0814, 0.0367],
+      "turn": [-1.96, 0.088, -0.887],
+      "scale": [0.644, 0.644, 0.644],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 9",
+      "at": [0.152, -0.0435, 0.0342],
+      "turn": [-1.31, 3.048, -0.334],
+      "scale": [0.507, 0.507, 0.507],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 10",
+      "at": [0.085, 0.0435, 0.0725],
+      "turn": [0.671, 2.932, 0.523],
+      "scale": [0.886, 0.886, 0.886],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 11",
+      "at": [0.2227, -0.2037, 0.0184],
+      "turn": [-1.484, 0.097, -1.506],
+      "scale": [0.886, 0.886, 0.886],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 12",
+      "at": [0.1278, 0.0735, 0.0695],
+      "turn": [0.763, 0.215, -2.582],
+      "scale": [0.549, 0.549, 0.549],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 13",
+      "at": [-0.1439, -0.0385, 0.0399],
+      "turn": [0.523, 0.091, -1.443],
+      "scale": [0.786, 0.786, 0.786],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "charcoal lump 14",
+      "at": [0.1191, -0.121, 0.0373],
+      "turn": [-1.94, 0.091, 0.447],
+      "scale": [0.678, 0.678, 0.678],
+      "part": "Log",
+      "settings": {"Length": 0.07, "Thickness": 0.045, "Seed": 9, "Knots": 0, "Thick end": "Broken", "Burnt": 1, "Burnt away": 0.2},
+      "materials": {"Bark": "Oak bark", "Wood": "Oak", "End grain": "Oak end grain", "Charred wood": "Glowing embers"}
+    },
+    {
+      "name": "ash bed",
+      "part": "Ash bed",
+      "settings": {"Length": 1.12, "Width": 1.08, "Height": 0.03, "Seed": 4, "Bits": 1, "Soot": 1},
+      "materials": {"Ash": "Ash", "Charcoal": "Glowing embers"}
+    }
+  ],
+  "ready_made": [{"name": "Burning campfire"}]
+}
